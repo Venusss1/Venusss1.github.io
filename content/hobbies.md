@@ -3,9 +3,11 @@
 <div class="development-feature-grid">
   <details class="development-feature-card">
     <summary class="development-service-summary">
-      <span class="caption-tag">Volunteer Teaching</span>
-      <h3>Wuba Cloud Teaching</h3>
-      <p>Lucun, Yunnan · Computer basics</p>
+      <div class="development-service-copy">
+        <span class="caption-tag">Volunteer Teaching</span>
+        <h3>Wuba Cloud Teaching</h3>
+        <p>Lucun, Yunnan · Computer basics</p>
+      </div>
       <span class="development-image-toggle">Expand image</span>
     </summary>
     <div class="development-image-frame">
@@ -15,9 +17,11 @@
 
   <details class="development-feature-card">
     <summary class="development-service-summary">
-      <span class="caption-tag">Contest Support</span>
-      <h3>CCPC Ladder Competition Volunteer</h3>
-      <p>Invigilation · Q&A · On-site order</p>
+      <div class="development-service-copy">
+        <span class="caption-tag">Contest Support</span>
+        <h3>CCPC Ladder Competition Volunteer</h3>
+        <p>Invigilation · Q&A · On-site order</p>
+      </div>
       <span class="development-image-toggle">Expand image</span>
     </summary>
     <div class="development-image-frame">
@@ -27,9 +31,11 @@
 
   <details class="development-feature-card">
     <summary class="development-service-summary">
-      <span class="caption-tag">Campus Activity</span>
-      <h3>Psychological Drama</h3>
-      <p>Rehearsal · Performance · Mental health theme</p>
+      <div class="development-service-copy">
+        <span class="caption-tag">Campus Activity</span>
+        <h3>Psychological Drama</h3>
+        <p>Rehearsal · Performance · Mental health theme</p>
+      </div>
       <span class="development-image-toggle">Expand image</span>
     </summary>
     <div class="development-image-frame">
@@ -39,9 +45,11 @@
 
   <details class="development-feature-card">
     <summary class="development-service-summary">
-      <span class="caption-tag">Culture</span>
-      <h3>Campus Chorus</h3>
-      <p>Group rehearsal · Stage performance</p>
+      <div class="development-service-copy">
+        <span class="caption-tag">Culture</span>
+        <h3>Campus Chorus</h3>
+        <p>Group rehearsal · Stage performance</p>
+      </div>
       <span class="development-image-toggle">Expand image</span>
     </summary>
     <div class="development-image-frame">
@@ -70,7 +78,6 @@
       <div class="life-album-copy">
         <span class="caption-tag">Daily Life</span>
         <h3>Pet Companionship</h3>
-        <div class="life-keywords"><span>Tuantuan</span><span>Juanjuan</span><span>Daily record</span></div>
         <span class="life-album-toggle">Expand / Collapse Album</span>
       </div>
     </summary>
@@ -94,7 +101,6 @@
       <div class="life-album-copy">
         <span class="caption-tag">Sports Habit</span>
         <h3>Badminton</h3>
-        <div class="life-keywords"><span>Badminton</span><span>Sports habit</span><span>Photos later</span></div>
         <span class="life-album-toggle">Expand / Collapse Album</span>
       </div>
     </summary>
