@@ -2173,7 +2173,8 @@
   line-height: 1.5;
 }
 
-.acad-text-page .research-page .home-section {
+.acad-text-page .research-page .home-section,
+.acad-text-page .development-page .home-section {
   margin-bottom: 2.5rem;
   padding: 1.5rem 1.75rem;
   border: 1px solid #eee;
@@ -2182,7 +2183,8 @@
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
-.acad-text-page .research-page .home-section__title {
+.acad-text-page .research-page .home-section__title,
+.acad-text-page .development-page .home-section__title {
   margin: 0 0 1rem !important;
   padding: 0 0 0.5rem !important;
   border: 0 !important;
@@ -2193,7 +2195,8 @@
   line-height: 1.2;
 }
 
-.acad-text-page .research-page .research-hero-v2 p {
+.acad-text-page .research-page .research-hero-v2 p,
+.acad-text-page .development-page .development-hero-v2 p {
   margin: 0 !important;
   color: #4a4f55 !important;
   line-height: 1.55;
@@ -2208,6 +2211,23 @@
 
 .acad-text-page .research-page .research-details {
   margin-top: 0;
+}
+
+.acad-text-page .development-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.acad-text-page .development-badges span {
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  background: #f9fafb;
+  color: #4b5563;
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .acad-text-page .research-kicker,
@@ -2414,6 +2434,14 @@
   object-fit: cover;
 }
 
+.acad-text-page .development-page .story-card img {
+  height: 7.2rem;
+}
+
+.acad-text-page .development-page .album-cover img {
+  height: 10rem;
+}
+
 .acad-text-page .album-cover-duo {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2487,7 +2515,7 @@
 }
 
 .acad-text-page .score {
-  color: #2563eb;
+  color: #333;
   font-size: 1.2em;
   font-weight: 700;
 }
