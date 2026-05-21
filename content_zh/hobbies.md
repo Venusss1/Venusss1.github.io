@@ -4,8 +4,10 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">志愿教学</span>
-        <h3>五八班云支教</h3>
+        <div class="development-service-heading">
+          <span class="caption-tag">志愿服务</span>
+          <h3>五八班云支教</h3>
+        </div>
         <p>云南绿村 · 计算机基础教学</p>
       </div>
       <span class="development-image-toggle">展开图像</span>
@@ -18,8 +20,10 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">赛事服务</span>
-        <h3>天梯赛志愿者</h3>
+        <div class="development-service-heading">
+          <span class="caption-tag">赛事服务</span>
+          <h3>天梯赛志愿者</h3>
+        </div>
         <p>现场监考 · 答疑 · 秩序维护</p>
       </div>
       <span class="development-image-toggle">展开图像</span>
@@ -32,9 +36,11 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">校园活动</span>
-        <h3>心理剧活动</h3>
-        <p>排练 · 演出 · 心理健康主题</p>
+        <div class="development-service-heading">
+          <span class="caption-tag">校园活动</span>
+          <h3>心理剧活动</h3>
+        </div>
+        <p>剧本排练 · 参赛作品拍摄 · 心理健康主题</p>
       </div>
       <span class="development-image-toggle">展开图像</span>
     </summary>
@@ -46,8 +52,10 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">文化活动</span>
-        <h3>红歌会</h3>
+        <div class="development-service-heading">
+          <span class="caption-tag">文化活动</span>
+          <h3>红歌会</h3>
+        </div>
         <p>集体排练 · 舞台展示</p>
       </div>
       <span class="development-image-toggle">展开图像</span>
@@ -60,9 +68,11 @@
 
 <div class="development-mini-grid">
   <div class="development-mini-card">
-    <span class="activity-tag">学生工作</span>
-    <h3>班级宣传委员</h3>
-    <p>大一时期担任班级宣传委员，参与班级文化活动策划与宣传。</p>
+    <div class="development-mini-heading">
+      <span class="activity-tag">学生工作</span>
+      <h3>班级宣传委员</h3>
+    </div>
+    <p>担任班级宣传委员，参与班级文化活动策划与宣传。</p>
   </div>
 </div>
 

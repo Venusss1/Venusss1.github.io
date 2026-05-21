@@ -4,8 +4,10 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">Volunteer Teaching</span>
-        <h3>Wuba Cloud Teaching</h3>
+        <div class="development-service-heading">
+          <span class="caption-tag">Volunteer Service</span>
+          <h3>Wuba Cloud Teaching</h3>
+        </div>
         <p>Lucun, Yunnan · Computer basics</p>
       </div>
       <span class="development-image-toggle">Expand image</span>
@@ -18,8 +20,10 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">Contest Support</span>
-        <h3>CCPC Ladder Competition Volunteer</h3>
+        <div class="development-service-heading">
+          <span class="caption-tag">Contest Service</span>
+          <h3>CCPC Ladder Competition Volunteer</h3>
+        </div>
         <p>Invigilation · Q&A · On-site order</p>
       </div>
       <span class="development-image-toggle">Expand image</span>
@@ -32,9 +36,11 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">Campus Activity</span>
-        <h3>Psychological Drama</h3>
-        <p>Rehearsal · Performance · Mental health theme</p>
+        <div class="development-service-heading">
+          <span class="caption-tag">Campus Activity</span>
+          <h3>Psychological Drama</h3>
+        </div>
+        <p>Script rehearsal · Competition video production · Mental health theme</p>
       </div>
       <span class="development-image-toggle">Expand image</span>
     </summary>
@@ -46,8 +52,10 @@
   <details class="development-feature-card">
     <summary class="development-service-summary">
       <div class="development-service-copy">
-        <span class="caption-tag">Culture</span>
-        <h3>Campus Chorus</h3>
+        <div class="development-service-heading">
+          <span class="caption-tag">Cultural Activity</span>
+          <h3>Campus Chorus</h3>
+        </div>
         <p>Group rehearsal · Stage performance</p>
       </div>
       <span class="development-image-toggle">Expand image</span>
@@ -60,9 +68,11 @@
 
 <div class="development-mini-grid">
   <div class="development-mini-card">
-    <span class="activity-tag">Student Work</span>
-    <h3>Class Publicity Officer</h3>
-    <p>Served as class publicity officer during freshman year and participated in planning and promoting class cultural activities.</p>
+    <div class="development-mini-heading">
+      <span class="activity-tag">Student Work</span>
+      <h3>Class Publicity Officer</h3>
+    </div>
+    <p>Served as class publicity officer and participated in planning and promoting class cultural activities.</p>
   </div>
 </div>
 

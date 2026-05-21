@@ -2521,6 +2521,30 @@
   display: none;
 }
 
+.acad-text-page .development-service-heading,
+.acad-text-page .development-mini-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem 0.6rem;
+  align-items: center;
+  margin-bottom: 0.42rem;
+}
+
+.acad-text-page .development-service-heading h3,
+.acad-text-page .development-mini-heading h3 {
+  margin: 0 !important;
+}
+
+.acad-text-page .development-service-heading .caption-tag,
+.acad-text-page .development-mini-heading .activity-tag {
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.14rem 0.5rem;
+  background: #f8fafc;
+  color: #4b5563 !important;
+  letter-spacing: 0.02em !important;
+}
+
 .acad-text-page .development-service-copy p {
   margin: 0 !important;
   color: #4a4f55 !important;
