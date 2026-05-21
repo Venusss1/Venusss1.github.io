@@ -28,7 +28,7 @@
   </div>
   <div class="timeline-lane">
     <strong>清华大学 TLLM</strong>
-    <div class="lane-bar bar-tsinghua"><span class="lane-date">2026.01 - 2026.03</span><span>工业大模型 · 晶圆缺陷检测 · PHM · 持续学习（已结束）</span></div>
+    <div class="lane-bar bar-tsinghua"><span class="lane-date">2026.01 - 2026.03</span><span>工业大模型 · 晶圆缺陷检测 · 持续学习</span></div>
   </div>
   <div class="timeline-lane">
     <strong>哈工深 徐洋洋</strong>
@@ -42,6 +42,7 @@
     <div class="research-details">
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/ouc-logo.png" alt="中国海洋大学标识" loading="lazy">
       <div>
         <span class="research-label">OUC · 3D Reconstruction</span>
         <h3>都勇老师：3D Gaussian Splatting 科研入门</h3>
@@ -93,6 +94,7 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/ouc-logo.png" alt="中国海洋大学标识" loading="lazy">
       <div>
         <span class="research-label">OUC · Deep Learning Training</span>
         <h3>高峰老师：春芽训练营</h3>
@@ -131,6 +133,7 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/pku-logo.png" alt="北京大学标识" loading="lazy">
       <div>
         <span class="research-label">PKU · OpenDCAI / AgentFlow</span>
         <h3>张文涛老师课题组：OpenDCAI、AgentFlow 与多模态深度搜索</h3>
@@ -269,23 +272,23 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/tsinghua-logo.png" alt="清华大学标识" loading="lazy">
       <div>
         <span class="research-label">Tsinghua · Industrial AI</span>
-        <h3>清华大学 TLLM 项目组：工业大模型、晶圆缺陷检测与 PHM</h3>
+        <h3>清华大学 TLLM 项目组：工业大模型、晶圆缺陷检测与持续学习</h3>
       </div>
-      <span class="research-period">2026.01 - 2026.03，已结束</span>
+      <span class="research-period">2026.01 - 2026.03</span>
     </summary>
     <div class="research-body">
       <div class="detail-timeline">
         <article class="detail-step">
           <time>2026.01.29</time>
           <div>
-            <h4>拓展到工业 AI 与 PHM 场景</h4>
-            <p>通过清工智维 / 清华 TIIM Lab 相关交流，我开始接触工业大模型、晶圆缺陷检测和故障预测健康管理方向，将此前多模态搜索与数据构造经验拓展到高端制造和可靠性分析场景。</p>
+            <h4>拓展到工业 AI 与晶圆缺陷检测场景</h4>
+            <p>通过清工智维 / 清华 TIIM Lab 相关交流，我开始接触工业大模型、晶圆缺陷检测和工业可靠性方向，将此前多模态搜索与数据构造经验拓展到高端制造场景。</p>
             <div class="gain-tags">
               <span>工业 AI 入门✅️</span>
               <span>科研协作链路✅️</span>
-              <span>PHM⬆️</span>
             </div>
           </div>
         </article>
@@ -369,6 +372,7 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/hitsz-logo.png" alt="哈尔滨工业大学（深圳）标识" loading="lazy">
       <div>
         <span class="research-label">HITSZ · Physics Video Generation</span>
         <h3>徐洋洋老师：Physics 视频生成、MotionRAG 与物理对齐</h3>

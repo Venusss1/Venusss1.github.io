@@ -2291,9 +2291,9 @@
   flex-wrap: wrap;
   gap: 0.25rem 0.55rem;
   align-items: center;
-  border-radius: 999px !important;
-  min-height: 2.1rem;
-  padding: 0.38rem 0.75rem !important;
+  border-radius: 12px !important;
+  min-height: 3rem;
+  padding: 0.55rem 0.85rem !important;
   background: #f3f4f6 !important;
   color: #374151 !important;
   font-size: 0.86rem !important;
@@ -2317,6 +2317,7 @@
 
 .acad-text-page .bar-ouc-camp {
   grid-column: 3 / 4;
+  min-width: 11rem;
 }
 
 .acad-text-page .bar-pku {
@@ -2329,6 +2330,7 @@
 
 .acad-text-page .bar-hitsz {
   grid-column: 9 / 11;
+  min-width: 13rem;
 }
 
 .acad-text-page .research-details {
@@ -2342,12 +2344,22 @@
 }
 
 .acad-text-page .research-card > summary {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   gap: 1rem;
   align-items: center;
   padding: 0.9rem 1rem;
   cursor: pointer;
+}
+
+.acad-text-page .research-logo {
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fff;
+  object-fit: contain;
+  padding: 0.18rem;
 }
 
 .acad-text-page .research-card h3 {
@@ -2796,6 +2808,15 @@
 }
 
 @media (max-width: 760px) {
+  .acad-text-page .research-card > summary {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .acad-text-page .research-period {
+    grid-column: 2;
+    justify-self: start;
+  }
+
   .acad-text-page .detail-step,
   .acad-text-page .story-card {
     grid-template-columns: 1fr;

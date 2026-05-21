@@ -62,5 +62,5 @@ href = "/research"
 [[navigation]]
 title = "Development"
 type = "page"
-target = "hobbies"
-href = "/hobbies"
+target = "development"
+href = "/development"

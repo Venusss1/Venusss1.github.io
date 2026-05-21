@@ -28,7 +28,7 @@
   </div>
   <div class="timeline-lane">
     <strong>Tsinghua · TLLM</strong>
-    <div class="lane-bar bar-tsinghua"><span class="lane-date">2026.01 - 2026.03</span><span>Industrial LLMs · wafer defect detection · PHM · continual learning (completed)</span></div>
+    <div class="lane-bar bar-tsinghua"><span class="lane-date">2026.01 - 2026.03</span><span>Industrial LLMs · wafer defect detection · continual learning</span></div>
   </div>
   <div class="timeline-lane">
     <strong>HITSZ · Yangyang Xu</strong>
@@ -42,6 +42,7 @@
     <div class="research-details">
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/ouc-logo.png" alt="Ocean University of China logo" loading="lazy">
       <div>
         <span class="research-label">OUC · 3D Reconstruction</span>
         <h3>Yong Du: Getting Started with 3D Gaussian Splatting</h3>
@@ -81,6 +82,7 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/ouc-logo.png" alt="Ocean University of China logo" loading="lazy">
       <div>
         <span class="research-label">OUC · Deep Learning Training</span>
         <h3>Feng Gao: Chunya Training Camp</h3>
@@ -108,6 +110,7 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/pku-logo.png" alt="Peking University logo" loading="lazy">
       <div>
         <span class="research-label">PKU · OpenDCAI / AgentFlow</span>
         <h3>Wentao Zhang Group: OpenDCAI, AgentFlow, and Multimodal Deep Search</h3>
@@ -198,19 +201,20 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/tsinghua-logo.png" alt="Tsinghua University logo" loading="lazy">
       <div>
         <span class="research-label">Tsinghua · Industrial AI</span>
-        <h3>Tsinghua TLLM Project Group: Industrial LLMs, Wafer Defect Detection, and PHM</h3>
+        <h3>Tsinghua TLLM Project Group: Industrial LLMs, Wafer Defect Detection, and Continual Learning</h3>
       </div>
-      <span class="research-period">2026.01 - 2026.03, completed</span>
+      <span class="research-period">2026.01 - 2026.03</span>
     </summary>
     <div class="research-body">
       <div class="detail-timeline">
         <article class="detail-step">
           <time>2026.01.29 - 2026.02.02</time>
           <div>
-            <h4>Expanded into industrial AI and PHM scenarios</h4>
-            <p>Through the Tsinghua TIIM Lab / industrial AI collaboration, I moved into industrial LLMs, wafer defect detection, and prognostics and health management, extending my multimodal and data-centric experience to manufacturing and reliability analysis.</p>
+            <h4>Expanded into industrial AI and wafer defect detection</h4>
+            <p>Through the Tsinghua TIIM Lab / industrial AI collaboration, I moved into industrial LLMs, wafer defect detection, and industrial reliability, extending my multimodal and data-centric experience to manufacturing scenarios.</p>
             <div class="gain-tags">
               <span>Industrial AI✅️</span>
               <span>Attention✅️</span>
@@ -270,6 +274,7 @@
 
   <details class="research-card">
     <summary>
+      <img class="research-logo" src="/images/homepage/hitsz-logo.png" alt="Harbin Institute of Technology, Shenzhen logo" loading="lazy">
       <div>
         <span class="research-label">HITSZ · Physics Video Generation</span>
         <h3>Yangyang Xu: Physics Video Generation, MotionRAG, and Physics Alignment</h3>
