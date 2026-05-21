@@ -1,14 +1,10 @@
-<div class="development-hero">
-  <span class="section-kicker">Beyond Coursework</span>
-  <h2>综合发展</h2>
-  <p>经世致用，躬身力行。这里记录我在学生工作、志愿服务、公益活动、校园文化和兴趣生活中的经历。</p>
-</div>
-
 ## 实践与服务
 
-<div class="story-grid">
-  <div class="story-card">
-    <img src="/images/gallery/云支教.png" alt="五八班云支教" loading="lazy">
+<div class="development-feature-grid">
+  <div class="development-feature-card">
+    <div class="development-image-frame">
+      <img src="/images/gallery/云支教.png" alt="五八班云支教" loading="lazy">
+    </div>
     <div>
       <span class="caption-tag">志愿教学</span>
       <h3>五八班云支教</h3>
@@ -16,8 +12,10 @@
     </div>
   </div>
 
-  <div class="story-card">
-    <img src="/images/gallery/天梯赛.png" alt="天梯赛志愿服务" loading="lazy">
+  <div class="development-feature-card">
+    <div class="development-image-frame">
+      <img src="/images/gallery/天梯赛.png" alt="天梯赛志愿服务" loading="lazy">
+    </div>
     <div>
       <span class="caption-tag">赛事服务</span>
       <h3>天梯赛志愿者</h3>
@@ -25,8 +23,10 @@
     </div>
   </div>
 
-  <div class="story-card">
-    <img src="/images/gallery/心理剧.png" alt="心理剧活动" loading="lazy">
+  <div class="development-feature-card">
+    <div class="development-image-frame">
+      <img src="/images/gallery/心理剧.png" alt="心理剧活动" loading="lazy">
+    </div>
     <div>
       <span class="caption-tag">校园活动</span>
       <h3>心理剧活动</h3>
@@ -34,8 +34,10 @@
     </div>
   </div>
 
-  <div class="story-card">
-    <img src="/images/gallery/红歌会.png" alt="红歌会活动" loading="lazy">
+  <div class="development-feature-card">
+    <div class="development-image-frame">
+      <img src="/images/gallery/红歌会.png" alt="红歌会活动" loading="lazy">
+    </div>
     <div>
       <span class="caption-tag">文化活动</span>
       <h3>红歌会</h3>
@@ -44,13 +46,13 @@
   </div>
 </div>
 
-<div class="activity-list">
-  <div class="activity-card">
+<div class="development-mini-grid">
+  <div class="development-mini-card">
     <span class="activity-tag">学生工作</span>
     <h3>班级宣传委员</h3>
     <p>大一时期担任班级宣传委员，参与班级文化活动策划与宣传。</p>
   </div>
-  <div class="activity-card">
+  <div class="development-mini-card">
     <span class="activity-tag">公益活动</span>
     <h3>乡村儿童阅读计划</h3>
     <p>参与“乡村儿童阅读计划”，负责活动宣传与新媒体推广。</p>
@@ -59,66 +61,70 @@
 
 ## 兴趣生活
 
-<div class="album-grid">
-  <details class="album-card" open>
-    <summary>
-      <div class="album-cover album-cover-duo">
+<div class="life-album-grid">
+  <details class="life-album-card" open>
+    <summary class="life-album-summary">
+      <div class="life-album-preview">
         <img src="/images/gallery/宠物-猫-团.png" alt="宠物猫团团" loading="lazy">
         <img src="/images/gallery/宠物-狗-卷.png" alt="宠物狗卷卷" loading="lazy">
       </div>
-      <span class="caption-tag">生活记录</span>
-      <h3>宠物陪伴</h3>
-      <p>记录猫猫和狗狗的日常陪伴。</p>
-      <span class="album-hint">点击收起 / 展开相册</span>
+      <div class="life-album-copy">
+        <span class="caption-tag">生活记录</span>
+        <h3>宠物陪伴</h3>
+        <p>宠物猫团团和宠物狗卷卷的日常记录。</p>
+        <span class="life-album-toggle">展开 / 收起相册</span>
+      </div>
     </summary>
-    <div class="album-detail-grid">
+    <div class="life-album-panel">
       <figure>
         <img src="/images/gallery/宠物-猫-团.png" alt="宠物猫团团" loading="lazy">
-        <figcaption>宠物猫团团。</figcaption>
+        <figcaption>宠物猫团团</figcaption>
       </figure>
       <figure>
         <img src="/images/gallery/宠物-狗-卷.png" alt="宠物狗卷卷" loading="lazy">
-        <figcaption>宠物狗卷卷。</figcaption>
+        <figcaption>宠物狗卷卷</figcaption>
       </figure>
     </div>
   </details>
 
-  <details class="album-card">
-    <summary>
-      <div class="album-cover album-cover-placeholder">
+  <details class="life-album-card">
+    <summary class="life-album-summary">
+      <div class="life-album-preview life-album-placeholder">
         <span>Badminton</span>
       </div>
-      <span class="caption-tag">运动爱好</span>
-      <h3>羽毛球</h3>
-      <p>日常运动爱好为羽毛球，相关照片后续补充。</p>
-      <span class="album-hint">预留相册位置</span>
+      <div class="life-album-copy">
+        <span class="caption-tag">运动爱好</span>
+        <h3>羽毛球</h3>
+        <p>日常运动爱好为羽毛球，相关照片后续补充。</p>
+        <span class="life-album-toggle">展开 / 收起相册</span>
+      </div>
     </summary>
-    <div class="album-note">
-      后续新增羽毛球照片时，可以直接放入这个相册。
+    <div class="life-album-panel life-album-empty">
+      <span>羽毛球照片后续补充</span>
     </div>
   </details>
 </div>
 
 ## 通识课程
 
-<div class="course-grid">
-  <div class="course-card">
-    <span class="score">100</span>
+<div class="general-course-grid">
+  <div class="general-course-card">
+    <span class="course-score">100</span>
     <h3>创新团队建设与企业管理</h3>
     <p>团队协作 · 项目管理</p>
   </div>
-  <div class="course-card">
-    <span class="score">99</span>
+  <div class="general-course-card">
+    <span class="course-score">99</span>
     <h3>数字经济学</h3>
     <p>产业观察 · 数据思维</p>
   </div>
-  <div class="course-card">
-    <span class="score">98</span>
+  <div class="general-course-card">
+    <span class="course-score">98</span>
     <h3>当代政府与市场</h3>
     <p>公共治理 · 社会理解</p>
   </div>
-  <div class="course-card">
-    <span class="score">96</span>
+  <div class="general-course-card">
+    <span class="course-score">96</span>
     <h3>体育（初级网球）</h3>
     <p>运动习惯 · 身心平衡</p>
   </div>

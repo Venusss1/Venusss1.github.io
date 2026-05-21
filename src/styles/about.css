@@ -2387,26 +2387,205 @@
 .acad-text-page .album-grid,
 .acad-text-page .story-grid,
 .acad-text-page .activity-list,
-.acad-text-page .course-grid {
+.acad-text-page .course-grid,
+.acad-text-page .development-feature-grid,
+.acad-text-page .development-mini-grid,
+.acad-text-page .life-gallery-grid,
+.acad-text-page .life-album-grid,
+.acad-text-page .general-course-grid {
   display: grid;
   gap: 1rem;
 }
 
 .acad-text-page .album-grid,
 .acad-text-page .story-grid,
-.acad-text-page .course-grid {
+.acad-text-page .course-grid,
+.acad-text-page .development-feature-grid,
+.acad-text-page .life-album-grid,
+.acad-text-page .general-course-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.acad-text-page .activity-list {
+.acad-text-page .activity-list,
+.acad-text-page .development-mini-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.acad-text-page .life-gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .acad-text-page .album-card,
 .acad-text-page .story-card,
 .acad-text-page .activity-card,
-.acad-text-page .course-card {
+.acad-text-page .course-card,
+.acad-text-page .development-feature-card,
+.acad-text-page .development-mini-card,
+.acad-text-page .life-gallery-card,
+.acad-text-page .life-album-card,
+.acad-text-page .general-course-card {
   overflow: hidden;
+}
+
+.acad-text-page .development-feature-card,
+.acad-text-page .development-mini-card,
+.acad-text-page .life-gallery-card,
+.acad-text-page .life-album-card,
+.acad-text-page .general-course-card {
+  border: 1px solid #eee !important;
+  border-radius: 8px !important;
+  background: #fff !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05) !important;
+}
+
+.acad-text-page .development-feature-card {
+  padding: 0;
+}
+
+.acad-text-page .development-feature-card > div:last-child,
+.acad-text-page .life-gallery-card,
+.acad-text-page .general-course-card,
+.acad-text-page .development-mini-card {
+  padding: 0.9rem 1rem;
+}
+
+.acad-text-page .development-image-frame,
+.acad-text-page .life-image-frame {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f8f8;
+}
+
+.acad-text-page .development-image-frame img,
+.acad-text-page .life-image-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 16rem;
+  object-fit: contain;
+}
+
+.acad-text-page .life-image-frame {
+  margin: -0.9rem -1rem 0.85rem;
+  min-height: 11rem;
+}
+
+.acad-text-page .life-image-placeholder {
+  border-bottom: 1px dashed #d1d5db;
+  color: #9ca3af;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.acad-text-page .life-album-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.acad-text-page .life-album-card[open] {
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08) !important;
+}
+
+.acad-text-page .life-album-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 1rem;
+  align-items: center;
+  list-style: none;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+.acad-text-page .life-album-summary::-webkit-details-marker {
+  display: none;
+}
+
+.acad-text-page .life-album-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  min-height: 10rem;
+  border-radius: 7px;
+  background: #f7f7f7;
+}
+
+.acad-text-page .life-album-preview img,
+.acad-text-page .life-album-panel img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 18rem;
+  object-fit: contain;
+}
+
+.acad-text-page .life-album-placeholder {
+  display: grid;
+  grid-template-columns: 1fr;
+  place-items: center;
+  border: 1px dashed #d1d5db;
+  color: #9ca3af;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.acad-text-page .life-album-copy h3 {
+  margin: 0.35rem 0 !important;
+  color: #222 !important;
+  font-size: 1.02em !important;
+  font-weight: 700 !important;
+}
+
+.acad-text-page .life-album-copy p {
+  margin: 0 0 0.65rem !important;
+  color: #4a4f55 !important;
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.acad-text-page .life-album-toggle {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.22rem 0.65rem;
+  background: #f8f8f8;
+  color: #4b5563;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.acad-text-page .life-album-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  border-top: 1px solid #f0f0f0;
+  padding: 1rem;
+  background: #fbfbfb;
+}
+
+.acad-text-page .life-album-panel figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.acad-text-page .life-album-panel figcaption {
+  border-top: 1px solid #f0f0f0;
+  padding: 0.45rem 0.6rem;
+  color: #6b7280;
+  font-size: 0.82rem;
+}
+
+.acad-text-page .life-album-empty {
+  display: grid;
+  min-height: 8rem;
+  place-items: center;
+  border-top: 1px dashed #d1d5db;
+  color: #9ca3af;
+  font-weight: 600;
 }
 
 .acad-text-page .album-card summary {
@@ -2460,7 +2639,11 @@
 .acad-text-page .album-card h3,
 .acad-text-page .story-card h3,
 .acad-text-page .activity-card h3,
-.acad-text-page .course-card h3 {
+.acad-text-page .course-card h3,
+.acad-text-page .development-feature-card h3,
+.acad-text-page .development-mini-card h3,
+.acad-text-page .life-gallery-card h3,
+.acad-text-page .general-course-card h3 {
   margin: 0.35rem 0 !important;
   color: #222 !important;
   font-size: 1.02em !important;
@@ -2471,6 +2654,10 @@
 .acad-text-page .story-card p,
 .acad-text-page .activity-card p,
 .acad-text-page .course-card p,
+.acad-text-page .development-feature-card p,
+.acad-text-page .development-mini-card p,
+.acad-text-page .life-gallery-card p,
+.acad-text-page .general-course-card p,
 .acad-text-page .section-intro,
 .acad-text-page .album-note {
   color: #4a4f55 !important;
@@ -2520,6 +2707,25 @@
   font-weight: 700;
 }
 
+.acad-text-page .general-course-card {
+  position: relative;
+  padding-top: 1rem;
+}
+
+.acad-text-page .course-score {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3rem;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  background: #f7f7f7;
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
 .dark .acad-dynamic-shell {
   background: #fafafa !important;
 }
@@ -2553,7 +2759,14 @@
   .acad-text-page .story-grid,
   .acad-text-page .activity-list,
   .acad-text-page .course-grid,
-  .acad-text-page .album-detail-grid {
+  .acad-text-page .album-detail-grid,
+  .acad-text-page .development-feature-grid,
+  .acad-text-page .development-mini-grid,
+  .acad-text-page .life-gallery-grid,
+  .acad-text-page .life-album-grid,
+  .acad-text-page .life-album-summary,
+  .acad-text-page .life-album-panel,
+  .acad-text-page .general-course-grid {
     grid-template-columns: 1fr;
   }
 }
