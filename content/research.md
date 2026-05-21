@@ -40,7 +40,7 @@
   <section class="home-section">
     <h2 class="home-section__title">Detailed Experience</h2>
     <div class="research-details">
-  <details class="research-card" open>
+  <details class="research-card">
     <summary>
       <div>
         <span class="research-label">OUC · 3D Reconstruction</span>
@@ -106,7 +106,7 @@
     </div>
   </details>
 
-  <details class="research-card" open>
+  <details class="research-card">
     <summary>
       <div>
         <span class="research-label">PKU · OpenDCAI / AgentFlow</span>
@@ -196,7 +196,7 @@
     </div>
   </details>
 
-  <details class="research-card" open>
+  <details class="research-card">
     <summary>
       <div>
         <span class="research-label">Tsinghua · Industrial AI</span>
@@ -268,7 +268,7 @@
     </div>
   </details>
 
-  <details class="research-card" open>
+  <details class="research-card">
     <summary>
       <div>
         <span class="research-label">HITSZ · Physics Video Generation</span>

@@ -57,7 +57,7 @@
 ## Interests & Life
 
 <div class="life-album-grid">
-  <details class="life-album-card" open>
+  <details class="life-album-card">
     <summary class="life-album-summary">
       <div class="life-album-preview">
         <img src="/images/gallery/宠物-猫-团.png" alt="Pet cat" loading="lazy">
