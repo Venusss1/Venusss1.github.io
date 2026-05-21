@@ -16,23 +16,23 @@
   </div>
   <div class="timeline-lane">
     <strong>OUC · Yong Du</strong>
-    <div class="lane-bar bar-ouc-3dgs">3DGS entry and paper reproduction</div>
+    <div class="lane-bar bar-ouc-3dgs"><span class="lane-date">2025.04 - 2025.09</span><span>3DGS entry and paper reproduction</span></div>
   </div>
   <div class="timeline-lane">
     <strong>OUC · Feng Gao</strong>
-    <div class="lane-bar bar-ouc-camp">Chunya Training Camp · Deep learning basics</div>
+    <div class="lane-bar bar-ouc-camp"><span class="lane-date">2025.09</span><span>Chunya Training Camp · Deep learning basics</span></div>
   </div>
   <div class="timeline-lane">
     <strong>PKU · Wentao Zhang</strong>
-    <div class="lane-bar bar-pku">OpenDCAI / AgentFlow: benchmark construction → automatic data synthesis → agent post-training</div>
+    <div class="lane-bar bar-pku"><span class="lane-date">2025.10 - Present</span><span>OpenDCAI / AgentFlow: benchmark construction → automatic data synthesis → agent post-training</span></div>
   </div>
   <div class="timeline-lane">
     <strong>Tsinghua · TLLM</strong>
-    <div class="lane-bar bar-tsinghua">Industrial LLMs · wafer defect detection · PHM · continual learning (completed)</div>
+    <div class="lane-bar bar-tsinghua"><span class="lane-date">2026.01 - 2026.03</span><span>Industrial LLMs · wafer defect detection · PHM · continual learning (completed)</span></div>
   </div>
   <div class="timeline-lane">
     <strong>HITSZ · Yangyang Xu</strong>
-    <div class="lane-bar bar-hitsz">Physics video generation · MotionRAG · physics alignment (after Tsinghua)</div>
+    <div class="lane-bar bar-hitsz"><span class="lane-date">2026.03 - 2026.05</span><span>Physics video generation · MotionRAG · physics alignment</span></div>
   </div>
     </div>
   </section>

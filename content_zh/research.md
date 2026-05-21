@@ -16,23 +16,23 @@
   </div>
   <div class="timeline-lane">
     <strong>OUC 都勇</strong>
-    <div class="lane-bar bar-ouc-3dgs">3DGS 科研入门与论文复现</div>
+    <div class="lane-bar bar-ouc-3dgs"><span class="lane-date">2025.04 - 2025.09</span><span>3DGS 科研入门与论文复现</span></div>
   </div>
   <div class="timeline-lane">
     <strong>OUC 高峰</strong>
-    <div class="lane-bar bar-ouc-camp">春芽训练营 · 深度学习基础</div>
+    <div class="lane-bar bar-ouc-camp"><span class="lane-date">2025.09</span><span>春芽训练营 · 深度学习基础</span></div>
   </div>
   <div class="timeline-lane">
     <strong>北京大学 张文涛</strong>
-    <div class="lane-bar bar-pku">OpenDCAI / AgentFlow：Benchmark 构造 → 自动数据合成 → Agent 后训练</div>
+    <div class="lane-bar bar-pku"><span class="lane-date">2025.10 - 至今</span><span>OpenDCAI / AgentFlow：Benchmark 构造 → 自动数据合成 → Agent 后训练</span></div>
   </div>
   <div class="timeline-lane">
     <strong>清华大学 TLLM</strong>
-    <div class="lane-bar bar-tsinghua">工业大模型 · 晶圆缺陷检测 · PHM · 持续学习（已结束）</div>
+    <div class="lane-bar bar-tsinghua"><span class="lane-date">2026.01 - 2026.03</span><span>工业大模型 · 晶圆缺陷检测 · PHM · 持续学习（已结束）</span></div>
   </div>
   <div class="timeline-lane">
     <strong>哈工深 徐洋洋</strong>
-    <div class="lane-bar bar-hitsz">Physics 视频生成 · MotionRAG · 物理一致性（清华后衔接）</div>
+    <div class="lane-bar bar-hitsz"><span class="lane-date">2026.03 - 2026.05</span><span>Physics 视频生成 · MotionRAG · 物理一致性</span></div>
   </div>
     </div>
   </section>
