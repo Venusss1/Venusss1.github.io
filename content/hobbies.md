@@ -52,11 +52,6 @@
     <h3>Class Publicity Officer</h3>
     <p>Served as class publicity officer during freshman year and participated in planning and promoting class cultural activities.</p>
   </div>
-  <div class="development-mini-card">
-    <span class="activity-tag">Public Welfare</span>
-    <h3>Rural Children Reading Program</h3>
-    <p>Participated in the Rural Children Reading Program and handled publicity and social-media promotion.</p>
-  </div>
 </div>
 
 ## Interests & Life

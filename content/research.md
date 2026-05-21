@@ -1,10 +1,4 @@
 <div class="research-page">
-  <section class="home-section research-hero-v2">
-    <span class="research-kicker">Research Journey</span>
-    <h2 class="home-section__title">Research Experience</h2>
-    <p>My research experience started from paper reproduction and engineering practice, and gradually moved into benchmark construction, automated quality control, experimental analysis, multimodal agent post-training, and physics-aware video generation. The timeline highlights how these tracks connect, while the detailed records emphasize growth, research judgment, and concrete outputs.</p>
-  </section>
-
   <section class="home-section">
     <h2 class="home-section__title">Overlapping Timeline</h2>
     <div class="timeline-lanes">

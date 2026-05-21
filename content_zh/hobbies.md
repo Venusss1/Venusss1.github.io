@@ -52,11 +52,6 @@
     <h3>班级宣传委员</h3>
     <p>大一时期担任班级宣传委员，参与班级文化活动策划与宣传。</p>
   </div>
-  <div class="development-mini-card">
-    <span class="activity-tag">公益活动</span>
-    <h3>乡村儿童阅读计划</h3>
-    <p>参与“乡村儿童阅读计划”，负责活动宣传与新媒体推广。</p>
-  </div>
 </div>
 
 ## 兴趣生活

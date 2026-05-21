@@ -1,10 +1,4 @@
 <div class="research-page">
-  <section class="home-section research-hero-v2">
-    <span class="research-kicker">Research Journey</span>
-    <h2 class="home-section__title">科研经历</h2>
-    <p>我的科研经历从论文复现和工程入门起步，逐步进入 Benchmark 构造、自动化质检、实验分析、多模态 Agent 后训练与物理视频生成等方向。时间线记录不同科研主线的衔接关系，详细经历侧重展示能力递进、问题意识和阶段性产出。</p>
-  </section>
-
   <section class="home-section">
     <h2 class="home-section__title">交叉时间轴</h2>
     <div class="timeline-lanes">
