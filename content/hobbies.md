@@ -1,49 +1,53 @@
 ## Practice & Service
 
 <div class="development-feature-grid">
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">Volunteer Teaching</span>
+      <h3>Wuba Cloud Teaching</h3>
+      <p>Lucun, Yunnan · Computer basics</p>
+      <span class="development-image-toggle">Expand image</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/云支教.png" alt="Wuba Cloud Teaching" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">Volunteer Teaching</span>
-      <h3>Wuba Cloud Teaching</h3>
-      <p>Participated in cloud teaching for students in Lucun, Yunnan, and taught basic computer knowledge.</p>
-    </div>
-  </div>
+  </details>
 
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">Contest Support</span>
+      <h3>CCPC Ladder Competition Volunteer</h3>
+      <p>Invigilation · Q&A · On-site order</p>
+      <span class="development-image-toggle">Expand image</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/天梯赛.png" alt="CCPC Ladder Competition volunteer" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">Contest Support</span>
-      <h3>CCPC Ladder Competition Volunteer</h3>
-      <p>Served as a volunteer for the ladder competition, supporting invigilation, Q&A, and on-site order.</p>
-    </div>
-  </div>
+  </details>
 
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">Campus Activity</span>
+      <h3>Psychological Drama</h3>
+      <p>Rehearsal · Performance · Mental health theme</p>
+      <span class="development-image-toggle">Expand image</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/心理剧.png" alt="Psychological drama activity" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">Campus Activity</span>
-      <h3>Psychological Drama</h3>
-      <p>Participated in rehearsal and performance for a campus psychological drama activity.</p>
-    </div>
-  </div>
+  </details>
 
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">Culture</span>
+      <h3>Campus Chorus</h3>
+      <p>Group rehearsal · Stage performance</p>
+      <span class="development-image-toggle">Expand image</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/红歌会.png" alt="Campus chorus activity" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">Culture</span>
-      <h3>Campus Chorus</h3>
-      <p>Participated in a campus chorus activity, including group rehearsal and stage performance.</p>
-    </div>
-  </div>
+  </details>
 </div>
 
 <div class="development-mini-grid">
@@ -66,7 +70,7 @@
       <div class="life-album-copy">
         <span class="caption-tag">Daily Life</span>
         <h3>Pet Companionship</h3>
-        <p>Daily records of pet cat Tuantuan and pet dog Juanjuan.</p>
+        <div class="life-keywords"><span>Tuantuan</span><span>Juanjuan</span><span>Daily record</span></div>
         <span class="life-album-toggle">Expand / Collapse Album</span>
       </div>
     </summary>
@@ -90,7 +94,7 @@
       <div class="life-album-copy">
         <span class="caption-tag">Sports Habit</span>
         <h3>Badminton</h3>
-        <p>Photos will be added later.</p>
+        <div class="life-keywords"><span>Badminton</span><span>Sports habit</span><span>Photos later</span></div>
         <span class="life-album-toggle">Expand / Collapse Album</span>
       </div>
     </summary>

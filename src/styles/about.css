@@ -2501,11 +2501,39 @@
   padding: 0;
 }
 
-.acad-text-page .development-feature-card > div:last-child,
 .acad-text-page .life-gallery-card,
 .acad-text-page .general-course-card,
 .acad-text-page .development-mini-card {
   padding: 0.9rem 1rem;
+}
+
+.acad-text-page .development-service-summary {
+  list-style: none;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+}
+
+.acad-text-page .development-service-summary::-webkit-details-marker {
+  display: none;
+}
+
+.acad-text-page .development-service-summary p {
+  margin: 0 0 0.65rem !important;
+  color: #4a4f55 !important;
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.acad-text-page .development-image-toggle {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.22rem 0.65rem;
+  background: #f8f8f8;
+  color: #4b5563;
+  font-size: 0.78rem;
+  font-weight: 600;
 }
 
 .acad-text-page .development-image-frame,
@@ -2513,8 +2541,11 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  border-bottom: 1px solid #f0f0f0;
   background: #f8f8f8;
+}
+
+.acad-text-page .development-image-frame {
+  border-top: 1px solid #f0f0f0;
 }
 
 .acad-text-page .development-image-frame img,
@@ -2600,6 +2631,23 @@
   color: #4a4f55 !important;
   font-size: 0.95em;
   line-height: 1.55;
+}
+
+.acad-text-page .life-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.35rem 0 0.7rem;
+}
+
+.acad-text-page .life-keywords span {
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 0.18rem 0.52rem;
+  background: #fff;
+  color: #6b7280;
+  font-size: 0.76rem;
+  font-weight: 600;
 }
 
 .acad-text-page .life-album-toggle {

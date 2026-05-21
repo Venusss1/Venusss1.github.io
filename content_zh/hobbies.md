@@ -1,49 +1,53 @@
 ## 实践与服务
 
 <div class="development-feature-grid">
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">志愿教学</span>
+      <h3>五八班云支教</h3>
+      <p>云南绿村 · 计算机基础教学</p>
+      <span class="development-image-toggle">展开图像</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/云支教.png" alt="五八班云支教" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">志愿教学</span>
-      <h3>五八班云支教</h3>
-      <p>参与云南绿村计算机云支教志愿活动，为山区学生讲授计算机基础内容。</p>
-    </div>
-  </div>
+  </details>
 
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">赛事服务</span>
+      <h3>天梯赛志愿者</h3>
+      <p>现场监考 · 答疑 · 秩序维护</p>
+      <span class="development-image-toggle">展开图像</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/天梯赛.png" alt="天梯赛志愿服务" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">赛事服务</span>
-      <h3>天梯赛志愿者</h3>
-      <p>参与天梯赛志愿服务，负责现场监考、答疑和秩序维护。</p>
-    </div>
-  </div>
+  </details>
 
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">校园活动</span>
+      <h3>心理剧活动</h3>
+      <p>排练 · 演出 · 心理健康主题</p>
+      <span class="development-image-toggle">展开图像</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/心理剧.png" alt="心理剧活动" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">校园活动</span>
-      <h3>心理剧活动</h3>
-      <p>参加心理剧排练与演出，参与校园心理健康主题活动。</p>
-    </div>
-  </div>
+  </details>
 
-  <div class="development-feature-card">
+  <details class="development-feature-card">
+    <summary class="development-service-summary">
+      <span class="caption-tag">文化活动</span>
+      <h3>红歌会</h3>
+      <p>集体排练 · 舞台展示</p>
+      <span class="development-image-toggle">展开图像</span>
+    </summary>
     <div class="development-image-frame">
       <img src="/images/gallery/红歌会.png" alt="红歌会活动" loading="lazy">
     </div>
-    <div>
-      <span class="caption-tag">文化活动</span>
-      <h3>红歌会</h3>
-      <p>参加校园红歌会活动，参与集体排练和舞台展示。</p>
-    </div>
-  </div>
+  </details>
 </div>
 
 <div class="development-mini-grid">
@@ -66,7 +70,7 @@
       <div class="life-album-copy">
         <span class="caption-tag">生活记录</span>
         <h3>宠物陪伴</h3>
-        <p>宠物猫团团和宠物狗卷卷的日常记录。</p>
+        <div class="life-keywords"><span>团团</span><span>卷卷</span><span>日常记录</span></div>
         <span class="life-album-toggle">展开 / 收起相册</span>
       </div>
     </summary>
@@ -90,7 +94,7 @@
       <div class="life-album-copy">
         <span class="caption-tag">运动爱好</span>
         <h3>羽毛球</h3>
-        <p>日常运动爱好为羽毛球，相关照片后续补充。</p>
+        <div class="life-keywords"><span>羽毛球</span><span>运动爱好</span><span>照片待补充</span></div>
         <span class="life-album-toggle">展开 / 收起相册</span>
       </div>
     </summary>
