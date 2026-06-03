@@ -1,4 +1,4 @@
-## 实践与服务
+## 🤝 实践与服务
 
 <div class="development-feature-grid">
   <details class="development-feature-card">
@@ -76,7 +76,7 @@
   </div>
 </div>
 
-## 兴趣生活
+## 🎨 兴趣生活
 
 <div class="life-album-grid">
   <details class="life-album-card">
@@ -128,7 +128,7 @@
   </details>
 </div>
 
-## 通识课程
+## 📚 通识课程
 
 <div class="general-course-grid">
   <div class="general-course-card">

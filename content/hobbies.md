@@ -1,4 +1,4 @@
-## Practice & Service
+## 🤝 Practice & Service
 
 <div class="development-feature-grid">
   <details class="development-feature-card">
@@ -76,7 +76,7 @@
   </div>
 </div>
 
-## Interests & Life
+## 🎨 Interests & Life
 
 <div class="life-album-grid">
   <details class="life-album-card">
@@ -128,7 +128,7 @@
   </details>
 </div>
 
-## General Education
+## 📚 General Education
 
 <div class="general-course-grid">
   <div class="general-course-card">
