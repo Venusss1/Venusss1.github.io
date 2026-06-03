@@ -105,8 +105,9 @@
 
   <details class="life-album-card">
     <summary class="life-album-summary">
-      <div class="life-album-preview life-album-placeholder">
-        <span>Badminton</span>
+      <div class="life-album-preview">
+        <img src="/images/gallery/羽毛球-1.jpg" alt="Badminton" loading="lazy">
+        <img src="/images/gallery/羽毛球-2.jpg" alt="Badminton" loading="lazy">
       </div>
       <div class="life-album-copy">
         <span class="caption-tag">Sports Habit</span>
@@ -114,8 +115,15 @@
         <span class="life-album-toggle">Expand / Collapse Album</span>
       </div>
     </summary>
-    <div class="life-album-panel life-album-empty">
-      <span>Badminton photos will be added later.</span>
+    <div class="life-album-panel">
+      <figure>
+        <img src="/images/gallery/羽毛球-1.jpg" alt="Badminton" loading="lazy">
+        <figcaption>Badminton</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/gallery/羽毛球-2.jpg" alt="Badminton" loading="lazy">
+        <figcaption>Badminton</figcaption>
+      </figure>
     </div>
   </details>
 </div>

@@ -105,8 +105,9 @@
 
   <details class="life-album-card">
     <summary class="life-album-summary">
-      <div class="life-album-preview life-album-placeholder">
-        <span>Badminton</span>
+      <div class="life-album-preview">
+        <img src="/images/gallery/羽毛球-1.jpg" alt="羽毛球" loading="lazy">
+        <img src="/images/gallery/羽毛球-2.jpg" alt="羽毛球" loading="lazy">
       </div>
       <div class="life-album-copy">
         <span class="caption-tag">运动爱好</span>
@@ -114,8 +115,15 @@
         <span class="life-album-toggle">展开 / 收起相册</span>
       </div>
     </summary>
-    <div class="life-album-panel life-album-empty">
-      <span>羽毛球照片后续补充</span>
+    <div class="life-album-panel">
+      <figure>
+        <img src="/images/gallery/羽毛球-1.jpg" alt="羽毛球" loading="lazy">
+        <figcaption>羽毛球</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/gallery/羽毛球-2.jpg" alt="羽毛球" loading="lazy">
+        <figcaption>羽毛球</figcaption>
+      </figure>
     </div>
   </details>
 </div>
