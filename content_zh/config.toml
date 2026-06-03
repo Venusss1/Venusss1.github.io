@@ -21,11 +21,12 @@ type = "page"
 target = "about"
 href = "/"
 
-[[navigation]]
-title = "科研经历"
-type = "page"
-target = "research"
-href = "/research"
+# 临时隐藏「科研经历」页面：取消下面注释即可恢复
+# [[navigation]]
+# title = "科研经历"
+# type = "page"
+# target = "research"
+# href = "/research"
 
 [[navigation]]
 title = "综合发展"

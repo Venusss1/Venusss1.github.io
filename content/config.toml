@@ -53,11 +53,13 @@ type = "page"
 target = "about"
 href = "/"
 
-[[navigation]]
-title = "Research"
-type = "page"
-target = "research"
-href = "/research"
+# 临时隐藏「科研经历 / Research」页面：取消下面注释即可恢复
+# 内容文件 research.toml / research.md / research.md.backup 均已保留
+# [[navigation]]
+# title = "Research"
+# type = "page"
+# target = "research"
+# href = "/research"
 
 [[navigation]]
 title = "Development"
