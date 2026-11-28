@@ -1836,6 +1836,12 @@
   border-bottom: 0;
 }
 
+.acad-homepage .intern-entry__logos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
 .acad-homepage .intern-entry__logo {
   display: grid;
   place-items: center;

@@ -1,8 +1,8 @@
 <div class="homepage-sections acad-homepage">
   <section class="home-section" id="welcome">
-    <h2 class="home-section__title">👋 欢迎！</h2>
+    <h2 class="home-section__title">研究方向</h2>
     <div class="home-section__body">
-      <p>我在中国海洋大学学习数据科学与大数据技术。我的研究方向包括以数据为中心的 AI（DCAI）、后训练数据合成、多模态深度搜索和智能体强化学习。</p>
+      <p>DCAI、后训练数据合成、DeepResearch、Agentic&nbsp;RL、Search&nbsp;Agent</p>
     </div>
     <div class="about-actions">
       <a href="/files/resume.pdf" class="about-btn" download="Yanzhe-Shan-Resume.pdf">下载简历</a>
@@ -54,7 +54,7 @@
       <div class="kv-item"><div class="kv-item__main"><strong>绩点：</strong><span class="top-rank">3.69/4.0</span></div></div>
       <div class="kv-item"><div class="kv-item__main"><strong>综合排名：</strong><span class="top-rank">1/46</span></div></div>
       <div class="kv-item"><div class="kv-item__main"><strong>英语六级：</strong>502</div></div>
-      <div class="kv-item"><div class="kv-item__main course-row"><strong>核心课程：</strong><span class="course-tags"><span class="course-tag">概率统计 <em>97.5</em></span><span class="course-tag">Python 科学计算 <em>94.5</em></span><span class="course-tag">并行与分布式计算 <em>93</em></span><span class="course-tag">操作系统 <em>92.5</em></span></span></div></div>
+      <div class="kv-item"><div class="kv-item__main course-row"><strong>核心课程：</strong><span class="course-tags"><span class="course-tag">Python 科学计算 <em>94.5</em></span><span class="course-tag">机器学习 <em>93</em></span><span class="course-tag">数据挖掘 <em>99</em></span><span class="course-tag">大数据技术 <em>98</em></span><span class="course-tag">概率统计 <em>97.5</em></span></span></div></div>
     </div>
   </section>
 
@@ -99,7 +99,10 @@
     <h2 class="home-section__title">🏢 企业实习</h2>
     <div class="intern-list">
       <article class="intern-entry">
-        <div class="intern-entry__logo intern-entry__logo--benyond"><img src="/images/homepage/benyond-logo.png" alt="本衍极智标志" /></div>
+        <div class="intern-entry__logos">
+          <div class="intern-entry__logo intern-entry__logo--benyond"><img src="/images/homepage/benyond-logo.png" alt="本衍极智标志" /></div>
+          <div class="intern-entry__logo"><img src="/images/homepage/huawei-logo.png" alt="华为标志" /></div>
+        </div>
         <div class="intern-entry__content">
           <div class="intern-entry__title">本衍极智</div>
           <div class="intern-entry__meta">实习 · 智能体后训练数据与评测</div>

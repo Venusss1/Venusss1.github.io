@@ -1,8 +1,8 @@
 <div class="homepage-sections acad-homepage">
   <section class="home-section" id="welcome">
-    <h2 class="home-section__title">👋 Welcome!</h2>
+    <h2 class="home-section__title">Research Interests</h2>
     <div class="home-section__body">
-      <p>I study Data Science and Big Data Technology at Ocean University of China. My research focuses on data-centric AI, data synthesis for post-training, multimodal deep search, and agentic reinforcement learning.</p>
+      <p>Data-centric AI (DCAI), post-training data synthesis, Deep&nbsp;Research, Agentic&nbsp;RL, and search&nbsp;agents.</p>
     </div>
     <div class="about-actions">
       <a href="/files/resume.pdf" class="about-btn" download="Yanzhe-Shan-Resume.pdf">Download CV</a>
@@ -54,7 +54,7 @@
       <div class="kv-item"><div class="kv-item__main"><strong>GPA:</strong> <span class="top-rank">3.69/4.0</span></div></div>
       <div class="kv-item"><div class="kv-item__main"><strong>Overall Ranking:</strong> <span class="top-rank">1/46</span></div></div>
       <div class="kv-item"><div class="kv-item__main"><strong>CET-6:</strong> 502</div></div>
-      <div class="kv-item"><div class="kv-item__main course-row"><strong>Core Coursework:</strong> <span class="course-tags"><span class="course-tag">Probability &amp; Statistics <em>97.5</em></span><span class="course-tag">Python Scientific Computing <em>94.5</em></span><span class="course-tag">Parallel &amp; Distributed Computing <em>93</em></span><span class="course-tag">Operating Systems <em>92.5</em></span></span></div></div>
+      <div class="kv-item"><div class="kv-item__main course-row"><strong>Core Coursework:</strong> <span class="course-tags"><span class="course-tag">Python Scientific Computing <em>94.5</em></span><span class="course-tag">Machine Learning <em>93</em></span><span class="course-tag">Data Mining <em>99</em></span><span class="course-tag">Big Data Technology <em>98</em></span><span class="course-tag">Probability &amp; Statistics <em>97.5</em></span></span></div></div>
     </div>
   </section>
 
@@ -99,7 +99,10 @@
     <h2 class="home-section__title">🏢 Industry Internships</h2>
     <div class="intern-list">
       <article class="intern-entry">
-        <div class="intern-entry__logo intern-entry__logo--benyond"><img src="/images/homepage/benyond-logo.png" alt="BENYOND AI logo" /></div>
+        <div class="intern-entry__logos">
+          <div class="intern-entry__logo intern-entry__logo--benyond"><img src="/images/homepage/benyond-logo.png" alt="BENYOND AI logo" /></div>
+          <div class="intern-entry__logo"><img src="/images/homepage/huawei-logo.png" alt="Huawei logo" /></div>
+        </div>
         <div class="intern-entry__content">
           <div class="intern-entry__title">BENYOND AI</div>
           <div class="intern-entry__meta">Intern · Agent post-training data and evaluation</div>
