@@ -104,7 +104,7 @@
           <div class="intern-entry__logo"><img src="/images/homepage/huawei-logo.png" alt="华为标志" /></div>
         </div>
         <div class="intern-entry__content">
-          <div class="intern-entry__title">本衍极智</div>
+          <div class="intern-entry__title">本衍极智&amp;华为</div>
           <div class="intern-entry__meta">实习 · 智能体后训练数据与评测</div>
           <div class="intern-entry__projects">
             <div><strong>GDPval-Plus</strong> 搭建 CoWork 类数据的自动化合成流水线。<a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus 数据卡</a></div>

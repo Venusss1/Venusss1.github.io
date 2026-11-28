@@ -104,7 +104,7 @@
           <div class="intern-entry__logo"><img src="/images/homepage/huawei-logo.png" alt="Huawei logo" /></div>
         </div>
         <div class="intern-entry__content">
-          <div class="intern-entry__title">BENYOND AI</div>
+          <div class="intern-entry__title">BENYOND AI &amp; Huawei</div>
           <div class="intern-entry__meta">Intern · Agent post-training data and evaluation</div>
           <div class="intern-entry__projects">
             <div><strong>GDPval-Plus</strong> Built an automated synthesis pipeline for CoWork-style agent data. <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus data card</a></div>
