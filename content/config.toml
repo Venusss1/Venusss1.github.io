@@ -1,12 +1,12 @@
 [site]
 title = "Yanzhe Shan"
-description = "Undergraduate student at Ocean University of China, researching Data-Centric AI and AI4Science."
+description = "Undergraduate at Ocean University of China researching data-centric AI, post-training data synthesis, multimodal deep search, and agentic reinforcement learning."
 favicon = "/favicon.svg"
-last_updated = "May 19, 2026"
+last_updated = "November 28, 2026"
 
 [author]
 name = "Yanzhe Shan"
-title = "Junior Undergraduate (Class of 2023)"
+title = "Undergraduate (2023 cohort)"
 institution = "Ocean University of China"
 avatar = "/bio.png"
 
@@ -60,6 +60,12 @@ href = "/"
 # type = "page"
 # target = "research"
 # href = "/research"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv/"
 
 [[navigation]]
 title = "Development"

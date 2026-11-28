@@ -1,11 +1,11 @@
 [site]
 title = "单衍喆"
-description = "中国海洋大学本科生，研究方向为 Data-Centric AI 和 AI4Science。"
-last_updated = "2026年5月19日"
+description = "中国海洋大学本科生，研究以数据为中心的 AI、后训练数据合成、多模态深度搜索与智能体强化学习。"
+last_updated = "2026年11月28日"
 
 [author]
 name = "单衍喆"
-title = "2023级 大三本科生"
+title = "2023 级本科生"
 institution = "中国海洋大学"
 
 [social]
@@ -27,6 +27,12 @@ href = "/"
 # type = "page"
 # target = "research"
 # href = "/research"
+
+[[navigation]]
+title = "个人简历"
+type = "page"
+target = "cv"
+href = "/cv/"
 
 [[navigation]]
 title = "综合发展"

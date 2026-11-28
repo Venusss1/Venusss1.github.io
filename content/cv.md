@@ -1,41 +1,34 @@
+Yanzhe Shan · Data-centric AI, multimodal deep search, and agent post-training
+
 ## Education
 
-**Ocean University of China (985)**, B.S. in Data Science and Big Data Technology, *2021 - 2025*
-- Academic Ranking: 2/37 | Overall Ranking: 1/37 | GPA: 3.69/4.0
-- CET-6: 502
-- Key Courses: Python Scientific Computing (94.5), Probability & Statistics (97.5), Parallel & Distributed Computing (93), Operating Systems (92.5), Computer Networks (91.5)
+- **Ocean University of China** · Undergraduate in Data Science and Big Data Technology, August 2023 to present. Overall rank **1/46**.
+- **Institute of Computing Technology, Chinese Academy of Sciences** · Research master’s program in Computer Science and Technology. Provisional admission for the 2027 intake.
 
-## Research Experience
+## Research and industry experience
 
-**Peking University - International Center for Machine Learning Research**, *2025.03 - Present*
-- Research Intern, Prof. Wentao Zhang's Group (OpenDCAI/AgentFlow)
-- Core Developer of AgentFlow: the first unified agent data synthesis framework covering RAG, MM-Doc, Deep Research, GUI, Text2SQL, Data Analysis, and Embodied Agent
-- Core Contributor to BrowseComp-V³: multi-modal web browsing agent benchmark (SIGIR 2026 submission)
-- MMDeepSearch: multi-modal deep search agent, responsible for SFT/RL post-training design and implementation
-  - Reconstructed Search-R1 using Verl's AgentLoop and Function Calling
-  - Reproduced DeepEyesV2 SFT pipeline and evaluation
-  - Reproduced Vision-DeepResearch RL pipeline; evaluated on BCV3 dataset with Kimi2.5/Qwen3.6-Plus/Vision-DeepResearch-8B
+### BENYOND AI · GDPval-Plus
 
-**Tsinghua University - TLLM Lab**, *2024*
-- Wafer defect detection with continual learning and class-incremental methods (based on Google's Nested-Learning)
-- Attention mechanism research & improvement, Continuous-Learning code adaptation
+October 2026 to present
 
-**Harbin Institute of Technology (Shenzhen)**, *2024*
-- MotionRAG-based controllable video generation research
-- Project reproduction, problem analysis, and dataset investigation
+- Built an automated pipeline for synthesizing professional tasks for agents. The tasks include multi-file workspaces, concrete deliverables, and itemized scoring criteria based on expert requirements.
+- Worked on quality checks for task specifications, deliverables, and rubrics. [GDPval-Plus data card](https://venusss1.github.io/gdpval-plus-datacard/datacard.html)
 
-## Technical Skills
+### Peking University · Center for Machine Learning Research
 
-- **Programming:** Python, C/C++, PyTorch
-- **LLM Training:** LlamaFactory, Verl, vLLM/SGLang, DeepSpeed, Ms-Swift, VlmEvalkit
-- **Training Paradigms:** SFT/RL, AgentLoop/FunctionCalling, PPO/DPO/GRPO, LLM-as-Judge, RAG
-- **Infrastructure:** Linux, Git, Docker, Conda, tmux, multi-GPU training (A100/H20/4090)
-- **Writing & Tools:** LaTeX/Overleaf, proficient in reading and writing English academic papers
-- **Languages:** Chinese (Native), English (CET-6 502)
+October 2025 to October 2026 · Research intern with Prof. Wentao Zhang, [OpenDCAI / AgentFlow](https://github.com/OpenDCAI/AgentFlow)
+
+- **BrowseComp-V³.** Contributed to expert-guided annotation and verification, OmniSeeker tool implementation, and evaluation of search trajectories and failure cases. The benchmark contains 300 multimodal browsing tasks. [Paper](https://arxiv.org/abs/2602.12876) · [Project](https://halcyon-zhang.github.io/BrowseComp-V3/)
+- **DeepVoyager-VL.** Worked on multimodal data synthesis, trajectory collection, and supervised fine-tuning of Qwen3-VL. Helped improve agent memory, concurrent tool calls, and stopping logic. The 8B and 30B-A3B models averaged 54.8 and 58.6, respectively, across ten benchmarks. [Paper](https://arxiv.org/abs/2608.01827) · [Project](https://halcyon-zhang.github.io/DeepVoyager-VL/)
+- **Vision-Planner.** Integrated a dedicated planner into a multimodal deep research framework. Adapted the framework for reinforcement learning and worked on function-call formats, parallel tool use, and GPU utilization.
+
+## Technical skills
+
+- **Post-training and serving.** SFT and agentic RL, including PPO, GRPO, and reward design. Experience with Megatron, DeepSpeed ZeRO, verl, Swift, LLaMA-Factory, vLLM, and SGLang.
+- **Agent systems.** MCP, ReAct, plan-and-execute workflows, long-horizon tool use, memory management, and evaluation.
+- **Engineering.** Python, Linux, Git, Docker, Hugging Face Transformers, ModelScope, and Weights & Biases.
 
 ## Awards
 
-- **Meritorious Winner (M Prize)** - MCM/ICM Mathematical Modeling Contest (*2024*)
-- **ACM Training Team Member** - Ocean University of China (*2023*)
-- **Provincial Award** - Lanqiao Cup & Ji Tiao Sai (*2023-2024*)
-- **Overall Ranking 1/37** - Comprehensive Assessment (*2024*)
+- Bronze Medal, ACM/ICPC Programming Contest
+- Meritorious Winner, Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling (MCM/ICM)

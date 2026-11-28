@@ -1819,6 +1819,10 @@
   border-bottom: 1px solid #f0f0f0;
 }
 
+.acad-homepage .intern-entry--without-logo {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
 .acad-homepage .intern-entry:last-child {
   border-bottom: 0;
 }
@@ -2073,6 +2077,14 @@
     grid-column: 2;
     justify-self: start;
     margin-top: 0;
+  }
+
+  .acad-homepage .intern-entry--without-logo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .acad-homepage .intern-entry--without-logo .intern-entry__date {
+    grid-column: 1;
   }
 
   .acad-homepage .competition-item {
