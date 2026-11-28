@@ -5,7 +5,7 @@
       <p>I study Data Science and Big Data Technology at Ocean University of China. My research focuses on data-centric AI, data synthesis for post-training, multimodal deep search, and agentic reinforcement learning.</p>
     </div>
     <div class="about-actions">
-      <a href="/cv/" class="about-btn">Curriculum vitae</a>
+      <a href="/files/resume.pdf" class="about-btn" download="Yanzhe-Shan-Resume.pdf">Download CV</a>
       <div class="about-contact">
         <button type="button" class="about-btn about-btn--secondary">Contact</button>
         <div class="about-contact-card">
@@ -67,7 +67,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2602.12876">BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">Core Contributor</span>
-            <span class="pub-card__type">arXiv preprint</span>
+            <span class="pub-card__type">arXiv preprint · <a href="https://api.openalex.org/works/W7129059347?select=display_name,cited_by_count">22 citations</a></span>
           </div>
           <p class="pub-card__abstract">A multimodal browsing benchmark with 300 verifiable tasks. OmniSeeker evaluates cross-page search, multi-hop reasoning, and the process leading to each answer.</p>
           <div class="pub-card__actions">
@@ -82,7 +82,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">Co-author</span>
-            <span class="pub-card__type">arXiv preprint</span>
+            <span class="pub-card__type">arXiv preprint · <a href="https://api.openalex.org/works/W7172383387?select=display_name,cited_by_count">5 citations</a></span>
           </div>
           <p class="pub-card__abstract">We synthesize long-horizon search data from multimodal event graphs and fine-tune Qwen3-VL so agents can acquire and use visual evidence during search.</p>
           <div class="pub-card__actions">
@@ -92,6 +92,7 @@
         </div>
       </article>
     </div>
+    <small class="pub-card__source">Citation counts from OpenAlex, checked 2026-11-29</small>
   </section>
 
   <section class="home-section" id="industry-internships">
@@ -102,7 +103,11 @@
         <div class="intern-entry__content">
           <div class="intern-entry__title">BENYOND AI</div>
           <div class="intern-entry__meta">Intern · Agent post-training data and evaluation</div>
-          <p class="intern-entry__desc">Built the GDPval-Plus data synthesis pipeline, turning expert requirements into long-horizon tasks with multi-file workspaces, concrete deliverables, and itemized rubrics. Also reviewed long-horizon finance tasks and synthesized data for programming and CAD/PCB workflows. <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus data card</a></p>
+          <div class="intern-entry__projects">
+            <div><strong>GDPval-Plus</strong> Built an automated synthesis pipeline for CoWork-style agent data. <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus data card</a></div>
+            <div><strong>Data quality</strong> Built tasks from real expert requirements, with multi-file workspaces and explicit deliverables. Checked positive and negative rubric criteria for atomicity, coverage, and accuracy.</div>
+            <div><strong>Other projects</strong> Reviewed long-horizon finance tasks for RL and contributed to data synthesis pipelines for programming, CAD/PCB, and scientific tasks.</div>
+          </div>
         </div>
         <div class="intern-entry__date">2026.10 – Present</div>
       </article>
@@ -116,8 +121,12 @@
         <div class="intern-entry__logo"><img src="/images/homepage/pku-logo.png" alt="Peking University logo" /></div>
         <div class="intern-entry__content">
           <div class="intern-entry__title">Peking University · Center for Machine Learning Research</div>
-          <div class="intern-entry__meta">Research Intern · Advised by Prof. Wentao Zhang</div>
-          <p class="intern-entry__desc">Researched multimodal deep search with OpenDCAI / AgentFlow. Contributed to data verification, OmniSeeker tool design, and process evaluation for BrowseComp-V³, and to trajectory synthesis and Qwen3-VL supervised fine-tuning for DeepVoyager-VL. Integrated a dedicated planner into the Vision-Planner search framework and adapted it for reinforcement learning.</p>
+          <div class="intern-entry__meta">Research Intern · Advised by Prof. Wentao Zhang · <a href="https://github.com/OpenDCAI/AgentFlow">OpenDCAI / AgentFlow</a></div>
+          <div class="intern-entry__projects">
+            <div><strong>BrowseComp-V³ (Benchmark + Agent)</strong> Contributed to constructing and verifying multimodal long-horizon tasks and trajectories. Designed and implemented five OmniSeeker tools and worked on answer accuracy, process scoring, failure analysis, and tool-use analysis.</div>
+            <div><strong>DeepVoyager-VL (Data Synthesis + SFT)</strong> Built multimodal VQA from knowledge graphs, stratified task difficulty, and collected trajectories. Contributed to Qwen3-VL supervised fine-tuning and improved agent memory and concurrent tool use.</div>
+            <div><strong>Vision-Planner (RL)</strong> Integrated a dedicated planner into a multimodal deep research framework and its RL training pipeline, addressing function-call formatting, GPU utilization, and parallel tool use.</div>
+          </div>
         </div>
         <div class="intern-entry__date">2025.10 – 2026.10</div>
       </article>

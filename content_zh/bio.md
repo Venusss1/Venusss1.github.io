@@ -5,7 +5,7 @@
       <p>我在中国海洋大学学习数据科学与大数据技术。我的研究方向包括以数据为中心的 AI（DCAI）、后训练数据合成、多模态深度搜索和智能体强化学习。</p>
     </div>
     <div class="about-actions">
-      <a href="/cv/" class="about-btn">个人简历</a>
+      <a href="/files/resume.pdf" class="about-btn" download="Yanzhe-Shan-Resume.pdf">下载简历</a>
       <div class="about-contact">
         <button type="button" class="about-btn about-btn--secondary">联系方式</button>
         <div class="about-contact-card">
@@ -67,7 +67,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2602.12876">BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">核心贡献者</span>
-            <span class="pub-card__type">arXiv 预印本</span>
+            <span class="pub-card__type">arXiv 预印本 · <a href="https://api.openalex.org/works/W7129059347?select=display_name,cited_by_count">被引 22 次</a></span>
           </div>
           <p class="pub-card__abstract">包含 300 道可验证任务的多模态浏览基准，采用 OmniSeeker 评估智能体的跨页面检索、多跳推理和搜索过程。</p>
           <div class="pub-card__actions">
@@ -82,7 +82,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">合著者</span>
-            <span class="pub-card__type">arXiv 预印本</span>
+            <span class="pub-card__type">arXiv 预印本 · <a href="https://api.openalex.org/works/W7172383387?select=display_name,cited_by_count">被引 5 次</a></span>
           </div>
           <p class="pub-card__abstract">从多模态事件图合成长程搜索数据，并对 Qwen3-VL 进行监督微调，让智能体在搜索过程中主动获取和使用视觉证据。</p>
           <div class="pub-card__actions">
@@ -92,6 +92,7 @@
         </div>
       </article>
     </div>
+    <small class="pub-card__source">引用量据 OpenAlex（2026-11-29 查询）</small>
   </section>
 
   <section class="home-section" id="industry-internships">
@@ -102,7 +103,11 @@
         <div class="intern-entry__content">
           <div class="intern-entry__title">本衍极智</div>
           <div class="intern-entry__meta">实习 · 智能体后训练数据与评测</div>
-          <p class="intern-entry__desc">搭建 GDPval-Plus 自动化数据合成流水线，将专家的真实工作需求转化为带多文件工作区、明确交付物和逐项评分规则的长程任务。参与金融长程任务验收，以及编程和 CAD/PCB 场景的数据合成。 <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus 数据卡</a></p>
+          <div class="intern-entry__projects">
+            <div><strong>GDPval-Plus</strong> 搭建 CoWork 类数据的自动化合成流水线。<a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus 数据卡</a></div>
+            <div><strong>数据质量</strong> 题目源于专家真实工作需求，提供多文件工作区，明确交付要求。正负判据逐条可判分，校验判据的原子性、覆盖范围与准确性。</div>
+            <div><strong>其他项目</strong> 参与专家平台金融长程 RL 题目验收，以及编程、CAD/PCB 和科学任务的数据合成与流水线搭建。</div>
+          </div>
         </div>
         <div class="intern-entry__date">2026.10 至今</div>
       </article>
@@ -116,8 +121,12 @@
         <div class="intern-entry__logo"><img src="/images/homepage/pku-logo.png" alt="北京大学标志" /></div>
         <div class="intern-entry__content">
           <div class="intern-entry__title">北京大学 · 国际机器学习研究中心</div>
-          <div class="intern-entry__meta">科研实习 · 导师：张文涛老师</div>
-          <p class="intern-entry__desc">在 OpenDCAI / AgentFlow 开展多模态深度搜索研究。参与 BrowseComp-V³ 的数据验证、OmniSeeker 工具设计与过程评测，以及 DeepVoyager-VL 的轨迹合成与 Qwen3-VL 监督微调。在 Vision-Planner 中将专用规划器接入搜索框架，并适配强化学习训练。</p>
+          <div class="intern-entry__meta">科研实习 · 导师：张文涛老师 · <a href="https://github.com/OpenDCAI/AgentFlow">OpenDCAI / AgentFlow</a></div>
+          <div class="intern-entry__projects">
+            <div><strong>BrowseComp-V³（Benchmark + Agent）</strong> 参与多模态、长程、可验证的数据构造和轨迹验收，设计与实现 OmniSeeker 的五种工具，开展答案准确率与过程评分、失败案例归因和工具调用分析。</div>
+            <div><strong>DeepVoyager-VL（数据合成 + SFT）</strong> 从知识图谱构建多模态 VQA 数据，进行难度分级和轨迹采集，参与 Qwen3-VL 监督微调，并优化记忆管理和工具并发。</div>
+            <div><strong>Vision-Planner（RL）</strong> 将专用 Planner 接入多模态 Deep Research 框架和 RL 训练，处理函数调用格式、GPU 利用率和工具并行。</div>
+          </div>
         </div>
         <div class="intern-entry__date">2025.10 – 2026.10</div>
       </article>

@@ -6,8 +6,8 @@ last_updated = "November 29, 2026"
 
 [author]
 name = "Yanzhe Shan"
-title = "Undergraduate (2023 cohort)"
-institution = "Ocean University of China"
+title = "Incoming master’s student (2027, provisional)"
+institution = "Institute of Computing Technology, CAS"
 avatar = "/bio.png"
 
 [social]
@@ -62,10 +62,11 @@ href = "/"
 # href = "/research"
 
 [[navigation]]
-title = "CV"
-type = "page"
+title = "Download CV"
+type = "link"
 target = "cv"
-href = "/cv/"
+href = "/files/resume.pdf"
+download = "Yanzhe-Shan-Resume.pdf"
 
 [[navigation]]
 title = "Development"

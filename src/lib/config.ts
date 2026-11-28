@@ -36,6 +36,7 @@ export interface SiteConfig {
     type: 'section' | 'page' | 'link';
     target: string;
     href: string;
+    download?: string;
   }>;
   sections?: Array<{
     id: string;

@@ -1776,6 +1776,12 @@
   font-style: italic;
 }
 
+.acad-homepage .pub-card__source {
+  display: block;
+  margin-top: 0.85rem;
+  font-size: 0.8rem;
+}
+
 .acad-homepage .pub-card__abstract {
   margin: 0 0 0.75rem;
   color: #6b7280;
@@ -1887,6 +1893,13 @@
 
 .acad-homepage .intern-entry__content a {
   display: inline-block;
+}
+
+.acad-homepage .intern-entry__projects {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+  font-size: 0.9em;
 }
 
 .acad-homepage .intern-entry__date {

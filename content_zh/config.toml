@@ -5,8 +5,8 @@ last_updated = "2026年11月29日"
 
 [author]
 name = "单衍喆"
-title = "2023 级本科生"
-institution = "中国海洋大学"
+title = "2027 级拟录取硕士生"
+institution = "中国科学院计算技术研究所"
 
 [social]
 location = "青岛，中国"
@@ -29,10 +29,11 @@ href = "/"
 # href = "/research"
 
 [[navigation]]
-title = "个人简历"
-type = "page"
+title = "下载简历"
+type = "link"
 target = "cv"
-href = "/cv/"
+href = "/files/resume.pdf"
+download = "Yanzhe-Shan-Resume.pdf"
 
 [[navigation]]
 title = "综合发展"

@@ -121,7 +121,7 @@ export default function Navigation({
         : pathname.startsWith(item.href));
 
   const getDesktopItemHref = (item: SiteConfig['navigation'][number]) =>
-    enableOnePageMode ? `/#${item.target}` : item.href;
+    enableOnePageMode && !item.download ? `/#${item.target}` : item.href;
 
   const activeItem = effectiveItems.find((item) => isDesktopItemActive(item)) ?? null;
   const activeHref = activeItem ? getDesktopItemHref(activeItem) : null;
@@ -225,8 +225,9 @@ export default function Navigation({
                             key={item.target}
                             href={href}
                             data-nav-href={href}
-                            prefetch={true}
-                            onClick={() => enableOnePageMode && setActiveHash(`#${item.target}`)}
+                            download={item.download}
+                            prefetch={!item.download}
+                            onClick={() => enableOnePageMode && !item.download && setActiveHash(`#${item.target}`)}
                             onMouseEnter={() => setHoveredHref(href)}
                             className={cn(
                               'relative px-3 py-2 text-sm font-medium rounded-lg transition-colors duration-150',
@@ -286,7 +287,7 @@ export default function Navigation({
                           ? pathname === '/'
                           : pathname.startsWith(item.href));
 
-                      const href = enableOnePageMode
+                      const href = enableOnePageMode && !item.download
                         ? (item.href === '/' ? '/' : `/#${item.target}`)
                         : item.href;
 
@@ -300,8 +301,9 @@ export default function Navigation({
                           <Disclosure.Button
                             as={Link}
                             href={href}
-                            prefetch={true}
-                            onClick={() => enableOnePageMode && setActiveHash(item.href === '/' ? '' : `#${item.target}`)}
+                            download={item.download}
+                            prefetch={!item.download}
+                            onClick={() => enableOnePageMode && !item.download && setActiveHash(item.href === '/' ? '' : `#${item.target}`)}
                             className={cn(
                               'block px-3 py-2 rounded-md text-base font-medium transition-all duration-200',
                               isActive
