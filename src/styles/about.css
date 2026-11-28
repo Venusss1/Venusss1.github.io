@@ -1465,6 +1465,10 @@
   object-fit: cover;
 }
 
+.acad-homepage .edu-item__logo--ict img {
+  object-fit: contain;
+}
+
 .acad-homepage .intern-item__logo.logo-wide {
   flex-basis: 116px;
   width: 116px;
@@ -1493,10 +1497,13 @@
 
 .acad-homepage .edu-item__title,
 .acad-homepage .intern-item__title {
-  overflow: hidden;
   color: #222;
   font-weight: 600;
   line-height: 1.25;
+}
+
+.acad-homepage .intern-item__title {
+  overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1819,10 +1826,6 @@
   border-bottom: 1px solid #f0f0f0;
 }
 
-.acad-homepage .intern-entry--without-logo {
-  grid-template-columns: minmax(0, 1fr) auto;
-}
-
 .acad-homepage .intern-entry:last-child {
   border-bottom: 0;
 }
@@ -1846,6 +1849,21 @@
   object-fit: contain;
 }
 
+.acad-homepage .intern-entry__logo--benyond {
+  position: relative;
+}
+
+.acad-homepage .intern-entry__logo--benyond img {
+  /* Use the symbol at the left of the original wordmark in the circular badge. */
+  position: absolute;
+  top: -48%;
+  left: -38.5%;
+  width: 572%;
+  max-width: none;
+  height: auto;
+  padding: 0;
+}
+
 .acad-homepage .intern-entry__title {
   margin: 0 0 0.15rem;
   color: #1f2933;
@@ -1865,6 +1883,10 @@
   color: #333;
   font-size: 0.9rem;
   line-height: 1.55;
+}
+
+.acad-homepage .intern-entry__content a {
+  display: inline-block;
 }
 
 .acad-homepage .intern-entry__date {
@@ -2044,18 +2066,24 @@
     scroll-margin-top: 5rem;
   }
 
-  .acad-homepage .edu-item,
+  .acad-homepage .edu-item {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: start;
+  }
+
   .acad-homepage .intern-item {
     flex-wrap: wrap;
     align-items: flex-start;
   }
 
-  .acad-homepage .edu-item__title,
   .acad-homepage .intern-item__title {
     white-space: normal;
   }
 
   .acad-homepage .edu-item__date {
+    grid-column: 2;
+    justify-self: start;
     margin-left: 0;
   }
 
@@ -2077,14 +2105,6 @@
     grid-column: 2;
     justify-self: start;
     margin-top: 0;
-  }
-
-  .acad-homepage .intern-entry--without-logo {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .acad-homepage .intern-entry--without-logo .intern-entry__date {
-    grid-column: 1;
   }
 
   .acad-homepage .competition-item {

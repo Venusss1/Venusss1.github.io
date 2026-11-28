@@ -38,6 +38,7 @@
         <div class="edu-item__date">2023.08 – Present</div>
       </article>
       <article class="edu-item">
+        <div class="edu-item__logo edu-item__logo--ict"><img src="/images/homepage/ict-logo.png" alt="Institute of Computing Technology, Chinese Academy of Sciences logo" /></div>
         <div class="edu-item__main">
           <div class="edu-item__title">Institute of Computing Technology, Chinese Academy of Sciences</div>
           <div class="edu-item__sub">Research master’s program in Computer Science and Technology</div>
@@ -61,7 +62,7 @@
     <h2 class="home-section__title">Pinned Publications</h2>
     <div class="pub-list">
       <article class="pub-card">
-        <div class="pub-card__thumb"><img src="/images/homepage/research-bcv3.png" alt="BrowseComp-V3 data construction pipeline" /></div>
+        <a class="pub-card__thumb" href="/images/homepage/research-bcv3.png"><img src="/images/homepage/research-bcv3.png" alt="BrowseComp-V³ data construction pipeline" width="1306" height="556" loading="lazy" /></a>
         <div class="pub-card__body">
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2602.12876">BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</a></h3>
           <div class="pub-card__meta">
@@ -76,6 +77,7 @@
         </div>
       </article>
       <article class="pub-card">
+        <a class="pub-card__thumb" href="/images/homepage/research-deepvoyager-vl.png"><img src="/images/homepage/research-deepvoyager-vl.png" alt="DeepVoyager-VL Figure 2: five stages from multimodal event graph construction to supervised fine-tuning" width="3000" height="1314" loading="lazy" /></a>
         <div class="pub-card__body">
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
@@ -92,23 +94,30 @@
     </div>
   </section>
 
-  <section class="home-section" id="internships">
-    <h2 class="home-section__title">💻 Internships</h2>
+  <section class="home-section" id="industry-internships">
+    <h2 class="home-section__title">🏢 Industry Internships</h2>
     <div class="intern-list">
-      <article class="intern-entry intern-entry--without-logo">
+      <article class="intern-entry">
+        <div class="intern-entry__logo intern-entry__logo--benyond"><img src="/images/homepage/benyond-logo.png" alt="BENYOND AI logo" /></div>
         <div class="intern-entry__content">
-          <div class="intern-entry__title">BENYOND AI · GDPval-Plus</div>
-          <div class="intern-entry__meta">Agent training and evaluation data</div>
-          <p class="intern-entry__desc">Built a data synthesis pipeline for real-world professional tasks, including multi-file workspaces, itemized scoring criteria, and checks on deliverables and rubrics. <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">View the GDPval-Plus data card</a></p>
+          <div class="intern-entry__title">BENYOND AI</div>
+          <div class="intern-entry__meta">Intern · Agent post-training data and evaluation</div>
+          <p class="intern-entry__desc">Built the GDPval-Plus data synthesis pipeline, turning expert requirements into long-horizon tasks with multi-file workspaces, concrete deliverables, and itemized rubrics. Also reviewed long-horizon finance tasks and synthesized data for programming and CAD/PCB workflows. <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus data card</a></p>
         </div>
         <div class="intern-entry__date">2026.10 – Present</div>
       </article>
+    </div>
+  </section>
+
+  <section class="home-section" id="internships">
+    <h2 class="home-section__title">💻 Research Internships</h2>
+    <div class="intern-list">
       <article class="intern-entry">
         <div class="intern-entry__logo"><img src="/images/homepage/pku-logo.png" alt="Peking University logo" /></div>
         <div class="intern-entry__content">
           <div class="intern-entry__title">Peking University · Center for Machine Learning Research</div>
           <div class="intern-entry__meta">Research Intern · Advised by Prof. Wentao Zhang</div>
-          <p class="intern-entry__desc">Worked on multimodal search agents with OpenDCAI / AgentFlow, contributing to evaluation for BrowseComp-V³, data synthesis and post-training for DeepVoyager-VL, and planner integration and reinforcement learning for Vision-Planner.</p>
+          <p class="intern-entry__desc">Researched multimodal deep search with OpenDCAI / AgentFlow. Contributed to data verification, OmniSeeker tool design, and process evaluation for BrowseComp-V³, and to trajectory synthesis and Qwen3-VL supervised fine-tuning for DeepVoyager-VL. Integrated a dedicated planner into the Vision-Planner search framework and adapted it for reinforcement learning.</p>
         </div>
         <div class="intern-entry__date">2025.10 – 2026.10</div>
       </article>

@@ -38,6 +38,7 @@
         <div class="edu-item__date">2023.08 至今</div>
       </article>
       <article class="edu-item">
+        <div class="edu-item__logo edu-item__logo--ict"><img src="/images/homepage/ict-logo.png" alt="中国科学院计算技术研究所标志" /></div>
         <div class="edu-item__main">
           <div class="edu-item__title">中国科学院计算技术研究所</div>
           <div class="edu-item__sub">计算机科学与技术（学术型硕士）</div>
@@ -61,7 +62,7 @@
     <h2 class="home-section__title">精选论文</h2>
     <div class="pub-list">
       <article class="pub-card">
-        <div class="pub-card__thumb"><img src="/images/homepage/research-bcv3.png" alt="BrowseComp-V³ 数据构造流程图" /></div>
+        <a class="pub-card__thumb" href="/images/homepage/research-bcv3.png"><img src="/images/homepage/research-bcv3.png" alt="BrowseComp-V³ 数据构造流程图" width="1306" height="556" loading="lazy" /></a>
         <div class="pub-card__body">
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2602.12876">BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</a></h3>
           <div class="pub-card__meta">
@@ -76,6 +77,7 @@
         </div>
       </article>
       <article class="pub-card">
+        <a class="pub-card__thumb" href="/images/homepage/research-deepvoyager-vl.png"><img src="/images/homepage/research-deepvoyager-vl.png" alt="DeepVoyager-VL 图 2：从多模态事件图构造到监督微调的五阶段流程" width="3000" height="1314" loading="lazy" /></a>
         <div class="pub-card__body">
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
@@ -92,23 +94,30 @@
     </div>
   </section>
 
-  <section class="home-section" id="internships">
-    <h2 class="home-section__title">💻 科研实习</h2>
+  <section class="home-section" id="industry-internships">
+    <h2 class="home-section__title">🏢 企业实习</h2>
     <div class="intern-list">
-      <article class="intern-entry intern-entry--without-logo">
+      <article class="intern-entry">
+        <div class="intern-entry__logo intern-entry__logo--benyond"><img src="/images/homepage/benyond-logo.png" alt="本衍极智标志" /></div>
         <div class="intern-entry__content">
-          <div class="intern-entry__title">本衍极智 · GDPval-Plus</div>
-          <div class="intern-entry__meta">智能体训练与评测数据</div>
-          <p class="intern-entry__desc">搭建面向真实职业任务的数据合成流水线，生成多文件工作区和可逐条评分的判据，并验证交付物与评分规则。 <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">查看 GDPval-Plus 数据卡</a></p>
+          <div class="intern-entry__title">本衍极智</div>
+          <div class="intern-entry__meta">实习 · 智能体后训练数据与评测</div>
+          <p class="intern-entry__desc">搭建 GDPval-Plus 自动化数据合成流水线，将专家的真实工作需求转化为带多文件工作区、明确交付物和逐项评分规则的长程任务。参与金融长程任务验收，以及编程和 CAD/PCB 场景的数据合成。 <a href="https://venusss1.github.io/gdpval-plus-datacard/datacard.html">GDPval-Plus 数据卡</a></p>
         </div>
         <div class="intern-entry__date">2026.10 至今</div>
       </article>
+    </div>
+  </section>
+
+  <section class="home-section" id="internships">
+    <h2 class="home-section__title">💻 科研实习</h2>
+    <div class="intern-list">
       <article class="intern-entry">
         <div class="intern-entry__logo"><img src="/images/homepage/pku-logo.png" alt="北京大学标志" /></div>
         <div class="intern-entry__content">
           <div class="intern-entry__title">北京大学 · 国际机器学习研究中心</div>
           <div class="intern-entry__meta">科研实习 · 导师：张文涛老师</div>
-          <p class="intern-entry__desc">在 OpenDCAI / AgentFlow 参与多模态搜索智能体研究。工作包括 BrowseComp-V³ 的数据与评测、DeepVoyager-VL 的数据合成与后训练，以及 Vision-Planner 的规划器接入与强化学习训练。</p>
+          <p class="intern-entry__desc">在 OpenDCAI / AgentFlow 开展多模态深度搜索研究。参与 BrowseComp-V³ 的数据验证、OmniSeeker 工具设计与过程评测，以及 DeepVoyager-VL 的轨迹合成与 Qwen3-VL 监督微调。在 Vision-Planner 中将专用规划器接入搜索框架，并适配强化学习训练。</p>
         </div>
         <div class="intern-entry__date">2025.10 – 2026.10</div>
       </article>
