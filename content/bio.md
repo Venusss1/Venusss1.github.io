@@ -67,7 +67,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2602.12876">BrowseComp-V³: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">Core Contributor</span>
-            <span class="pub-card__type">arXiv preprint · <a href="https://api.openalex.org/works/W7129059347?select=display_name,cited_by_count">22 citations</a></span>
+            <span class="pub-card__type">arXiv preprint · <a href="https://www.alphaxiv.org/abs/2602.12876">20 citations</a></span>
           </div>
           <p class="pub-card__abstract">A multimodal browsing benchmark with 300 verifiable tasks. OmniSeeker evaluates cross-page search, multi-hop reasoning, and the process leading to each answer.</p>
           <div class="pub-card__actions">
@@ -82,7 +82,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">Co-author</span>
-            <span class="pub-card__type">arXiv preprint · <a href="https://api.openalex.org/works/W7172383387?select=display_name,cited_by_count">5 citations</a></span>
+            <span class="pub-card__type">arXiv preprint · <a href="https://www.alphaxiv.org/abs/2608.01827">17 citations</a></span>
           </div>
           <p class="pub-card__abstract">We synthesize long-horizon search data from multimodal event graphs and fine-tune Qwen3-VL so agents can acquire and use visual evidence during search.</p>
           <div class="pub-card__actions">
@@ -92,7 +92,7 @@
         </div>
       </article>
     </div>
-    <small class="pub-card__source">Citation counts from OpenAlex, checked 2026-11-29</small>
+    <small class="pub-card__source">Citation counts from alphaXiv, checked 2026-11-29</small>
   </section>
 
   <section class="home-section" id="industry-internships">
