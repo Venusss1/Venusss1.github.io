@@ -82,7 +82,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">合著者</span>
-            <span class="pub-card__type">AAAI 2027 主会技术轨道录用 · <a href="https://www.alphaxiv.org/abs/2608.01827">被引 17 次</a></span>
+            <span class="pub-card__type">AAAI 2027 · <a href="https://www.alphaxiv.org/abs/2608.01827">被引 17 次</a></span>
           </div>
           <p class="pub-card__abstract">从多模态事件图合成长程搜索数据，并对 Qwen3-VL 进行监督微调，让智能体在搜索过程中主动获取和使用视觉证据。</p>
           <div class="pub-card__actions">

@@ -82,7 +82,7 @@
           <h3 class="pub-card__title"><a href="https://arxiv.org/abs/2608.01827">DeepVoyager-VL: Incentivizing Vision-in-the-Loop Search for Long-Horizon Multimodal Agents</a></h3>
           <div class="pub-card__meta">
             <span class="pub-card__authors">Co-author</span>
-            <span class="pub-card__type">Accepted to AAAI 2027 (Main Technical Track) · <a href="https://www.alphaxiv.org/abs/2608.01827">17 citations</a></span>
+            <span class="pub-card__type">AAAI 2027 · <a href="https://www.alphaxiv.org/abs/2608.01827">17 citations</a></span>
           </div>
           <p class="pub-card__abstract">We synthesize long-horizon search data from multimodal event graphs and fine-tune Qwen3-VL so agents can acquire and use visual evidence during search.</p>
           <div class="pub-card__actions">
